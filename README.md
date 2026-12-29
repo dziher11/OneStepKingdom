@@ -1,6 +1,6 @@
 # One Step Kingdom — Privacy Policy
 
-Official Privacy Policy for the **One Step Kingdom** Android game (`com.onestepkingdom.game`), developed and published by **Green Mouse**:
+Official Privacy Policy for the **One Step Kingdom** Android game (`com.mouse.onestepkingdom`), developed and published by **Green Mouse**:
 
 - **Web:** [https://dziher11.github.io/OneStepKingdom/](https://dziher11.github.io/OneStepKingdom/)
 - **Direct HTML:** [https://dziher11.github.io/OneStepKingdom/privacy-policy.html](https://dziher11.github.io/OneStepKingdom/privacy-policy.html)
